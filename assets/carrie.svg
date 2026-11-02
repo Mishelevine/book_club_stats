@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="870" viewBox="0 0 600 870" role="img" aria-labelledby="title desc">
+  <title id="title">Кэрри — Стивен Кинг</title>
+  <desc id="desc">Авторская обложка читательского клуба: кремовая типографика, выпускное платье и тёмная капля на терракотовом фоне.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#a95742"/><stop offset="1" stop-color="#c87d5e"/></linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5ead6"/><stop offset="1" stop-color="#d9c49d"/></linearGradient>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h600v870H0z"/>
+  <path fill="#6e332b" opacity=".16" d="M0 0h20v870H0z"/>
+  <path d="M40 33h520v804H40z" fill="none" stroke="#f3dbc1" stroke-opacity=".4"/>
+  <text x="300" y="94" text-anchor="middle" fill="#f7ecdc" font-family="Georgia,serif" font-size="24" letter-spacing="7">СТИВЕН КИНГ</text>
+  <text x="300" y="287" text-anchor="middle" fill="#faf0df" font-family="Georgia,'Times New Roman',serif" font-size="102">Кэрри</text>
+  <g fill="none" stroke="#eed8b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M264 469l-9-37 27 16 18-26 18 26 27-16-9 37Z" fill="url(#ivory)" fill-opacity=".3"/>
+    <path d="M265 477h70" opacity=".72"/>
+    <g fill="#f5ead6" stroke="none"><circle cx="255" cy="432" r="3"/><circle cx="300" cy="422" r="3"/><circle cx="345" cy="432" r="3"/></g>
+    <path d="M277 513l-8 40m54-40 8 40" stroke-width="3"/>
+    <path d="M269 548q16-17 31 0 15-17 31 0l-13 48c4 37 28 81 62 128-45 17-115 17-160 0 34-47 58-91 62-128Z" fill="url(#ivory)" stroke="none"/>
+    <path d="M282 596q18 5 36 0" stroke="#b88463" opacity=".65"/>
+    <path d="M286 613q-5 62-29 105m43-101v110m14-114q5 62 29 105" stroke="#b88463" opacity=".5"/>
+    <path d="M220 724q80 29 160 0" opacity=".72"/>
+  </g>
+  <path d="M300 342c-3 14-13 21-13 31a13 13 0 0 0 26 0c0-10-10-17-13-31Z" fill="#743b33"/>
+  <path d="M294 373c-1 4 1 7 4 8" fill="none" stroke="#d8a385" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+  <g fill="none" stroke="#eed8b8" stroke-width="2" opacity=".5">
+    <path d="M222 681c-26-18-41-44-43-77m199 77c26-18 41-44 43-77"/>
+    <path d="M202 661c-21-2-31-13-32-26 15 3 27 11 32 26Zm196 0c21-2 31-13 32-26-15 3-27 11-32 26Z" fill="#dec79f" fill-opacity=".2"/>
+  </g>
+  <path d="M278 785h44" stroke="#f1dcc0"/>
+  <text x="300" y="815" text-anchor="middle" fill="#f7ecdc" font-family="Georgia,serif" font-size="13" letter-spacing="5">ЧИТАТЕЛЬСКИЙ КЛУБ</text>
+</svg>

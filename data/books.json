@@ -28,9 +28,26 @@
       "title": "Трудно быть богом",
       "author": "Аркадий и Борис Стругацкие",
       "cover": "assets/hard-to-be-a-god.svg",
-      "pages": null,
+      "pages": 256,
       "suggestedBy": "misha",
+      "status": "read",
+      "finishedAt": "2026-11-02",
+      "ratings": {
+        "misha": { "stars": 4, "text": "" },
+        "varya": { "stars": 2.5, "text": "" },
+        "yulia": { "stars": 2.5, "text": "" },
+        "dima": { "stars": 2.5, "text": "" }
+      }
+    },
+    {
+      "id": "carrie",
+      "title": "Кэрри",
+      "author": "Стивен Кинг",
+      "cover": "assets/carrie.svg",
+      "pages": 320,
+      "suggestedBy": null,
       "status": "reading",
+      "startedAt": "2026-11-02",
       "finishedAt": null,
       "ratings": {
         "misha": { "stars": null, "text": "" },
