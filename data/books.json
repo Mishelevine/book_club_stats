@@ -46,8 +46,24 @@
       "cover": "assets/carrie.svg",
       "pages": 320,
       "suggestedBy": "yulia",
-      "status": "reading",
+      "status": "read",
       "startedAt": "2026-11-02",
+      "finishedAt": "2026-11-22",
+      "ratings": {
+        "misha": { "stars": 4.5, "text": "" },
+        "varya": { "stars": 3, "text": "" },
+        "yulia": { "stars": 3.5, "text": "" },
+        "dima": { "stars": 4, "text": "" }
+      }
+    },
+    {
+      "id": "one-of-us-is-lying",
+      "title": "Один из нас лжёт",
+      "author": "Карен М. Макманус",
+      "cover": "assets/one-of-us-is-lying.jpg",
+      "pages": null,
+      "suggestedBy": null,
+      "status": "reading",
       "finishedAt": null,
       "ratings": {
         "misha": { "stars": null, "text": "" },
